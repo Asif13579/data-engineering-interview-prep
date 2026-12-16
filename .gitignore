@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.venv
+venv
+.env
+.env.local
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Java
+*.class
+target/
