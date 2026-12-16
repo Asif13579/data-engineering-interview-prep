@@ -21,10 +21,17 @@
 -- select * from practice.employees e where salary>(select avg(e2.salary) from practice.employees e2 where e2.department=e.department);
 
 -- 29. Find duplicate salaries
-select salary,count(*) as duplicate_count from practice.employees GROUP BY salary HAVING count(*)>1;
+-- select salary,count(*) as duplicate_count from practice.employees GROUP BY salary HAVING count(*)>1;
 
 -- 30. Find employees who joined in the same year
 -- select extract(year from joining_date) as joining_year,count(*) as employee_count from practice.employees GROUP BY extract(year from joining_date) having count(*)>1;
 
-select * from practice.employees WHERE EXTRACT(YEAR from joining_date) in (select extract(year from joining_date) from practice.employees group by extract(year from joining_date) HAVING count(*)>1);
+-- select * from practice.employees WHERE EXTRACT(YEAR from joining_date) in (select extract(year from joining_date) from practice.employees group by extract(year from joining_date) HAVING count(*)>1);
+
+
+-- create table practice.logs (id integer,num varchar);
+-- insert into practice.logs (id,num) values(1,1),(2,1),(3,1),(4,2),(5,1),(6,2),(7,2);
+
+-- select * from practice.logs;
+-- select a.num as ConsecutiveNums from practice.logs a JOIN practice.logs b on a.num=b.num and a.id=b.id+1 join practice.logs c on a.num=c.num and a.id=c.id+2;
 
