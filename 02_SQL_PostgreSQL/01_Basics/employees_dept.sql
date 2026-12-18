@@ -1,5 +1,5 @@
 -- Q2. Find employees who are not assigned to any department.
-SELECT * FROM practice.employees_dept e where not EXISTS(SELECT 1 FROM practice.departments_emp d where d.dept_id=e.dept_id);
+-- SELECT * FROM practice.employees_dept e where not EXISTS(SELECT 1 FROM practice.departments_emp d where d.dept_id=e.dept_id);
 -- Q1. Find employees earning more than ₹70,000 using EXISTS.
 -- SELECT * FROM practice.employees_dept e where EXISTS(SELECT 1 FROM practice.employees_dept x where x.emp_id=e.emp_id and x.salary>70000);
 -- 4. NOT EXISTS – Find departments without employees

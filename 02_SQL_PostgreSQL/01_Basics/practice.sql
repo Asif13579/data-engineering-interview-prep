@@ -34,4 +34,3 @@
 
 -- select * from practice.logs;
 -- select a.num as ConsecutiveNums from practice.logs a JOIN practice.logs b on a.num=b.num and a.id=b.id+1 join practice.logs c on a.num=c.num and a.id=c.id+2;
-
