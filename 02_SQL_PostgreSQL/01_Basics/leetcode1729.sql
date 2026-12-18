@@ -3,4 +3,6 @@
 -- select * from practice.followers;
 
 -- select user_id,count(follower_id) as followers_count from practice.followers GROUP BY user_id ORDER BY user_id asc;
-select user_id,count(DISTINCT follower_id) as followers_count from practice.followers GROUP BY user_id order by user_id asc;
+-- select user_id,count(DISTINCT follower_id) as followers_count from practice.followers GROUP BY user_id order by user_id asc;
+
+select * from binarytree;
