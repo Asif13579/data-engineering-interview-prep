@@ -5,3 +5,17 @@ psycopg2-binary
 pydantic
 joblib
 scikit-learn
+python-multipart
+pandas
+langchain-community 
+langchain-text-splitters 
+sentence-transformers
+youtube-transcript-api
+langchain-groq 
+langchain-google-genai 
+chromadb 
+python-dotenv
+gradio
+langchain_ollama
+pypdf
+faiss-cpu

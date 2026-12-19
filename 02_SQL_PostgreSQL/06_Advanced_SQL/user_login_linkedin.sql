@@ -24,6 +24,31 @@ group by 1 order by 1;
 -- (102, '2026-12-04'),
 -- (102, '2026-12-05');
 
+User_Logins
+
+| user_id | login_date |
+|---|---|
+| 101 | 2026-12-01 |
+| 101 | 2026-12-02 |
+| 101 | 2026-12-03 |
+| 101 | 2026-12-05 |
+| 101 | 2026-12-06 |
+| 102 | 2026-12-01 |
+| 102 | 2026-12-03 |
+| 102 | 2026-12-04 |
+| 102 | 2026-12-05 |
+
+Your task:
+
+Write a SQL query to find the longest consecutive login streak for each user.
+
+Expected output:
+
+| user_id | longest_streak |
+|---|---|
+| 101 | 3 |
+| 102 | 3 |
+
 
 WITH login_groups AS (
     SELECT
